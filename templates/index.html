@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grievance Triage (demo)</title>
+<style>body{font-family:system-ui;max-width:640px;margin:2rem auto;padding:0 1rem}textarea{width:100%;height:5rem}
+button{padding:.5rem 1rem}.box{border:1px solid #ccc;border-radius:8px;padding:1rem;margin:1rem 0}.urgent{color:#b00020}</style>
+<h1>Grievance Triage</h1><p>Student demo trained on synthetic data. Do not enter personal details.</p>
+<form method="post"><textarea name="complaint" required maxlength="500" placeholder="Type a complaint in English or Telugu"></textarea><br>
+<button>Classify</button></form>
+{% if result %}<div class="box"><b>Category:</b> {{ result.category }} (score {{ result.confidence }})
+{% if result.urgent %}<p class="urgent"><b>Flagged as a safety complaint.</b></p>{% endif %}
+{% if result.duplicate %}<p><b>Possible duplicate of:</b> {{ result.duplicate }}</p>{% endif %}
+{% if result.confidence < 0.4 %}<p>Low score: needs manual review.</p>{% endif %}</div>{% endif %}
+{% if counts %}<h2>Complaints by type</h2>
+{% for name, n in counts %}<div>{{ name }}: {{ n }}<div style="background:#1f3a5f;height:10px;width:{{ 100 * n / counts[0][1] }}%"></div></div>{% endfor %}{% endif %}
+{% if history %}<h2>Recent</h2><ul>{% for h in history %}<li>{{ h.category }}: {{ h.text }}</li>{% endfor %}</ul>{% endif %}
+</html>

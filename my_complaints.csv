@@ -1,0 +1,61 @@
+text,category
+my bill is double this month,Billing
+they charged me twice for the same month,Billing
+the units in my bill are more than I used,Billing
+my payment is not showing in the account,Billing
+why is there a late fee when I paid on time,Billing
+ఈ నెల కరెంట్ బిల్లు చాలా ఎక్కువగా వచ్చింది,Billing
+నేను బిల్లు కట్టినా ఇంకా బాకీ చూపిస్తోంది,Billing
+బిల్లులో యూనిట్లు తప్పుగా ఉన్నాయి,Billing
+ఒకే నెలకు రెండుసార్లు బిల్లు వేశారు,Billing
+సమయానికి కట్టినా జరిమానా వేశారు,Billing
+no current in our village since night,Power outage
+electricity went off two hours ago and has not come back,Power outage
+daily power cut during study time,Power outage
+our lane is completely dark,Power outage
+power supply stopped after the rain,Power outage
+మా వీధిలో కరెంట్ లేదు,Power outage
+రాత్రి నుండి మా ఊరిలో విద్యుత్ సరఫరా లేదు,Power outage
+ప్రతి రోజు కరెంట్ కోతలు ఉంటున్నాయి,Power outage
+వర్షం తర్వాత కరెంట్ రాలేదు,Power outage
+రెండు గంటల నుండి పవర్ పోయింది,Power outage
+bulbs are very dim due to low supply,Voltage
+fridge got damaged because of sudden high voltage,Voltage
+voltage keeps going up and down,Voltage
+water pump cannot run on this low voltage,Voltage
+tube lights blink every few minutes,Voltage
+మా ఇంట్లో వోల్టేజ్ చాలా తక్కువగా ఉంది,Voltage
+హై వోల్టేజ్ వల్ల టీవీ కాలిపోయింది,Voltage
+లైట్లు మినుకు మినుకుమంటున్నాయి,Voltage
+తక్కువ వోల్టేజ్ వల్ల మోటార్ నడవడం లేదు,Voltage
+వోల్టేజ్ పెరుగుతూ తగ్గుతూ ఉంది,Voltage
+the meter shows nothing on its screen,Meter
+my meter reading is jumping even when everything is off,Meter
+meter got burnt yesterday,Meter
+smart meter is showing an error,Meter
+nobody has come to take the meter reading,Meter
+మా మీటర్ పని చేయడం లేదు,Meter
+మీటర్ చాలా వేగంగా తిరుగుతోంది,Meter
+కాలిపోయిన మీటర్‌ను మార్చండి,Meter
+స్మార్ట్ మీటర్ తెరపై ఏమీ కనిపించడం లేదు,Meter
+మీటర్ రీడింగ్ తీయడానికి ఎవరూ రాలేదు,Meter
+I applied for a new connection last month and nothing happened,New connection
+need a connection for my new shop,New connection
+name change request on the service is still pending,New connection
+my application for extra load is not approved,New connection
+paid reconnection charges but supply not restored,New connection
+కొత్త కనెక్షన్ కోసం దరఖాస్తు చేసి నెల అయింది,New connection
+మా కొత్త ఇంటికి కరెంట్ కనెక్షన్ కావాలి,New connection
+సర్వీస్‌లో పేరు మార్పు ఇంకా జరగలేదు,New connection
+అదనపు లోడ్ దరఖాస్తుకు స్పందన లేదు,New connection
+రీకనెక్షన్ ఫీజు కట్టినా కనెక్షన్ ఇవ్వలేదు,New connection
+broken wire lying near our gate,Safety
+sparks are coming from the pole,Safety
+transformer caught fire,Safety
+a tree branch is touching the high tension line,Safety
+someone may get a shock from the open junction box,Safety
+రోడ్డు మీద కరెంట్ తీగ తెగి పడింది,Safety
+స్తంభం నుండి నిప్పురవ్వలు వస్తున్నాయి,Safety
+ట్రాన్స్‌ఫార్మర్ నుండి పొగ వస్తోంది,Safety
+స్కూల్ దగ్గర తీగలు కిందకు వేలాడుతున్నాయి,Safety
+కరెంట్ స్తంభం పడిపోయేలా ఉంది,Safety
